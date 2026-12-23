@@ -1,0 +1,16 @@
+STUDENT PERFORMANCE SUMMARY
+============================
+Students analyzed: 10
+Subjects analyzed: 3
+Overall average: 78.67
+Top student: Ananya Singh (93.33)
+Strongest subject: English (79.89)
+Lowest subject: Math (77.80)
+Students below 60: 1
+Missing scores: 2
+
+MISSING VALUES BY SUBJECT
+------------------------
+Math: 0 missing (0.00%)
+Science: 1 missing (10.00%)
+English: 1 missing (10.00%)

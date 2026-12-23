@@ -1,0 +1,11 @@
+Student_ID,Name,Math,Science,English,Average,Grade
+S001,Aarav Sharma,92,88.0,85.0,88.33,B
+S002,Diya Patel,76,82.0,79.0,79.0,C
+S003,Rohan Kumar,64,71.0,68.0,67.67,D
+S004,Ananya Singh,95,91.0,94.0,93.33,A
+S005,Vikram Joshi,58,62.0,55.0,58.33,F
+S006,Meera Nair,84,79.0,88.0,83.67,B
+S007,Arjun Reddy,72,75.0,,73.5,C
+S008,Kavya Iyer,89,,86.0,87.5,B
+S009,Ishaan Das,67,69.0,74.0,70.0,C
+S010,Zara Khan,81,85.0,90.0,85.33,B
